@@ -1,4 +1,4 @@
-# Stellarium Motion Control with IMU
+# Stellarium Motion Control with IMU(AHRS)
 
 This project reads orientation data (Pitch, Yaw) from an IMU sensor (e.g., JY901)  
 and sends **relative angle deltas** to the [Stellarium Remote Control Plugin](https://stellarium.org/)  
@@ -8,9 +8,9 @@ via the **`/api/main/move`** endpoint to control the Stellarium view in real tim
 
 ## Features
 
-- Reads IMU data over USB serial
+- Reads IMU(AHRS) data over USB serial
 - Parses accelerometer, gyroscope, and angle values
-- Sends **relative movement deltas** (ΔAz, ΔAlt) to Stellarium
+- Sends **position of IMU(AHRS)** (Az, Alt) to Stellarium
 - Enables smooth real-time view control
 
 ---
@@ -21,7 +21,7 @@ via the **`/api/main/move`** endpoint to control the Stellarium view in real tim
 - Stellarium (Remote Control Plugin enabled)
 - Dependencies:
   ```bash
-  pip install pyserial requests
+  pip install pyserial requests 
   ```
 
 ---
